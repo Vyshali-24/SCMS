@@ -3,14 +3,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.scms</groupID> 
-    <artifactId>StudentCourseManagementSystem</artifactid> 
+    <groupId>com.scms</groupId> 
+    <artifactId>StudentCourseManagementSystem</artifactId> 
     <version>1.0-SNAPSHOT</version> 
-    <packaging>waj</packaging> 
+    <packaging>war</packaging> 
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>18</maven.compiler.target> 
+        <maven.compiler.target>17</maven.compiler.target> 
         <failOnMissingWebXml>false</failOnMissingWebXml>
     </properties>
 
@@ -20,12 +20,13 @@
             <groupId>javax.servlet</groupId>
             <artifactId>javax.servlet-api</artifactId>
             <version>4.0.1</version>
+        </dependency>
 
         <!-- JSTL -->
         <dependency>
             <groupId>javax.servlet</groupId>
             <artifactId>jstl</artifactId>
-            <versoin>1.2</versoin> 
+            <version>1.2</version> 
         </dependency>
 
         <!-- JUnit -->
@@ -33,7 +34,7 @@
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
             <version>4.13.2</version>
-            <scope>tst</scope> 
+            <scope>test</scope> 
         </dependency>
     </dependencies>
 
